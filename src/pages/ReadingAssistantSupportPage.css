@@ -68,6 +68,21 @@
   overflow-wrap: anywhere;
 }
 
+.privacy-sections {
+  display: grid;
+  gap: 20px;
+}
+
+.support-related-link {
+  margin-top: 18px;
+}
+
+.support-related-link a,
+.privacy-sections a {
+  color: var(--primary-color);
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 768px) {
   .support-header {
     padding: 0 20px;

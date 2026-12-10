@@ -14,6 +14,7 @@ https://emreekincidev.com
 - React Router for client-side routing
 - ESLint support
 - Turkish support page for Okuma Asistanı at `/okuma-asistani/destek`
+- Turkish privacy policy for Okuma Asistanı at `/okuma-asistani/gizlilik`
 
 ## Project structure
 
@@ -47,5 +48,5 @@ npm run dev
 ## Notes
 
 - The app uses `react-router` for routing.
-- The web server must serve `index.html` for client-side routes, including direct requests to `/okuma-asistani/destek`.
+- The web server must serve `index.html` for client-side routes, including direct requests to `/okuma-asistani/destek` and `/okuma-asistani/gizlilik`.
 - The API integration is handled through the contact form and the custom API utility.
