@@ -13,6 +13,7 @@ https://emreekincidev.com
 - Vite-based development and build pipeline
 - React Router for client-side routing
 - ESLint support
+- Turkish support page for Okuma Asistanı at `/okuma-asistani/destek`
 
 ## Project structure
 
@@ -46,4 +47,5 @@ npm run dev
 ## Notes
 
 - The app uses `react-router` for routing.
+- The web server must serve `index.html` for client-side routes, including direct requests to `/okuma-asistani/destek`.
 - The API integration is handled through the contact form and the custom API utility.
