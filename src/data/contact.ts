@@ -10,7 +10,7 @@ export const CONTACT = {
   title: "İletişim",
   description:
     "Yeni projeler, iş teklifleri veya sadece merhaba demek içinbenimle iletişime geçmekten çekinmeyin. En kısa sürede size dönüş yapacağım.",
-  email: "emre3657@gmail.com",
+  email: "emree3657@gmail.com",
   linkedInAccount: "linkedin.com/in/emre-ekincii",
   location: "İstanbul, Türkiye",
 };
