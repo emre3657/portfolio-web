@@ -7,52 +7,77 @@ export function ReadingAssistantPrivacyPage() {
     <ReadingAssistantLayout>
       <title>Okuma Asistanı Gizlilik Politikası</title>
       <h1 className="section-title">Okuma Asistanı Gizlilik Politikası</h1>
+
       <div className="privacy-sections">
         <section className="support-card">
-          <h2>Görseller ve cihazda işleme</h2>
+          <h2>Görsellerden metin çıkarma</h2>
           <p>
-            Kamera, galeri ve belge tarayıcıdan alınan görseller metin çıkarmak
-            için kullanılır. İşlem sırasında geçici kopyalar oluşabilir. Metin
-            çıkarma işlemi Google ML Kit kullanılarak cihazda gerçekleştirilir.
-            Belge tarama Android'de Google Play Hizmetleri, iOS'ta VisionKit
-            üzerinden çalışır. Sesli okuma için okunacak metin cihazın seçili
-            seslendirme motoruna iletilir.
+            Fotoğraf çektiğinizde, galeriden bir görsel seçtiğinizde veya belge
+            taradığınızda, uygulama bu görseli metin çıkarmak için kullanır.
+            İşlem sırasında cihazınızda geçici görsel kopyaları oluşabilir.
+            Belge tarama Android’de Google Play Hizmetleri, iOS’ta Apple’ın
+            VisionKit teknolojisi üzerinden çalışır.
+          </p>
+          <p>
+            Görselden metin çıkarma işlemi Google ML Kit ile cihazınızda
+            yapılır. Google’ın açıklamasına göre ML Kit, bu işlemde kullanılan
+            görselleri ve çıkarılan metni Google sunucularına göndermez.
           </p>
         </section>
+
         <section className="support-card">
-          <h2>SDK ve hizmet sağlayıcıları</h2>
+          <h2>Teknik kullanım bilgileri</h2>
           <p>
-            Google’ın açıklamasına göre ML Kit, işlediği görselleri veya
-            çıkardığı metni Google sunucularına göndermez. Google, ML Kit’in
-            performans ve kullanım ölçümlerini tanılama, bakım ve iyileştirme
-            amacıyla işleyebilir. Seslendirme motorunun ağ kullanımı, seçilen
-            motora ve cihaz ayarlarına bağlı olabilir.
+            Google ML Kit, performansı ölçmek, hataları incelemek ve hizmeti
+            iyileştirmek için cihaz modeli, işletim sistemi sürümü, işlem süresi
+            ve hata kodları gibi teknik bilgileri Google’a iletebilir.
           </p>
         </section>
+
         <section className="support-card">
-          <h2>Cihazda saklanan bilgiler</h2>
+          <h2>Sesli okuma</h2>
           <p>
-            Kaydedilen metin, OCR satır bilgileri, kategoriler, okuma konumu,
-            ayraçlar ve tercihler cihazda saklanır. Kayıtlarınızı uygulamadan
-            silebilirsiniz.
+            Sesli okuma sırasında uygulama metni cihazınızda seçili sesli okuma
+            hizmetine iletir. Bu hizmetin internet kullanımı, hizmet
+            sağlayıcısına, seçtiğiniz sese ve cihaz ayarlarınıza bağlı olabilir.
           </p>
         </section>
+
+        <section className="support-card">
+          <h2>Kayıtları saklama ve silme</h2>
+          <p>
+            Kaydettiğiniz metinler, görseldeki satırların konum bilgileri,
+            kategorileriniz, okuma konumunuz, ayraçlarınız ve tercihleriniz
+            cihazınızda saklanır. Kayıtlı sayfaları ve belgeleri uygulama
+            içinden silebilirsiniz.
+          </p>
+        </section>
+
         <section className="support-card">
           <h2>Yedekleme ve cihaz aktarımı</h2>
           <p>
-            Sistem yedekleme ve cihaz aktarımı, cihaz ayarlarına bağlı olarak
-            kayıtlarınızı içerebilir. Uygulamadan dışa aktarılan yedek şifresiz
-            JSON veya isteğe bağlı parolalı bir dosya olabilir. Yedek dosyasını
-            bir bulut klasörüne kaydedebilirsiniz. Uygulamadaki bir kaydı
-            silmek, önceden dışa aktarılan yedek kopyalarını silmez.
+            Cihaz ayarlarınıza bağlı olarak kayıtlarınız sistem yedeğine dahil
+            edilebilir veya yeni cihazınıza aktarılabilir. Uygulamadan yedek
+            alırken şifresiz veya parola ile şifrelenmiş bir dosya
+            oluşturabilirsiniz. Dosyayı kaydettiğiniz konumu siz seçersiniz. Bu
+            konum bir bulut klasörü de olabilir.
+          </p>
+          <p>
+            Uygulamadan bir kaydı silmek, önceden dışa aktardığınız yedekleri
+            silmez. Bu dosyaları kaydettiğiniz konumdan ayrı olarak
+            silebilirsiniz. Telefonunuzun sistem yedekleme seçeneklerini cihaz
+            ayarlarından kontrol edebilirsiniz.
           </p>
         </section>
+
         <section className="support-card">
           <h2>İletişim</h2>
           <p>
+            Okuma Asistanı’nın geliştiricisi <strong>Emre Ekinci</strong>’dir.
             Gizlilikle ilgili sorularınız için{" "}
-            <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> adresine
-            ulaşabilirsiniz.
+            <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> üzerinden
+            bize ulaşabilirsiniz. Destek için e-posta gönderirseniz, adresinizi
+            ve mesajınızı talebinize yanıt vermek için kullanırız.
           </p>
           <p className="support-related-link">
             <Link to="/okuma-asistani/destek">Okuma Asistanı Destek</Link>
