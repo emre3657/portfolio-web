@@ -1,9 +1,16 @@
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { Link } from "react-router";
 import { FooterSection } from "./home/footer-section/FooterSection";
 import "./ReadingAssistantSupportPage.css";
 
 export function ReadingAssistantLayout({ children }: { children: ReactNode }) {
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  }, []);
+
   return (
     <div className="support-page" lang="tr">
       <header className="support-header">

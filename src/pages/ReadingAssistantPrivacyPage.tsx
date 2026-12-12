@@ -8,6 +8,10 @@ export function ReadingAssistantPrivacyPage() {
       <title>Okuma Asistanı Gizlilik Politikası</title>
       <h1 className="section-title">Okuma Asistanı Gizlilik Politikası</h1>
 
+      <p className="policy-updated">
+        Son güncelleme: <time dateTime="2026-12-13">13 Aralık 2026</time>
+      </p>
+
       <div className="privacy-sections">
         <section className="support-card">
           <h2>Görsellerden metin çıkarma</h2>
@@ -80,7 +84,12 @@ export function ReadingAssistantPrivacyPage() {
             ve mesajınızı talebinize yanıt vermek için kullanırız.
           </p>
           <p className="support-related-link">
-            <Link to="/okuma-asistani/destek">Okuma Asistanı Destek</Link>
+            <Link to="/okuma-asistani/destek">Destek</Link>
+          </p>
+          <p className="support-related-link">
+            <Link to="/okuma-asistani/kullanim-kosullari">
+              Kullanım Koşulları
+            </Link>
           </p>
         </section>
       </div>

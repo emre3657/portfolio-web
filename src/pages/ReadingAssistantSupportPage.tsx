@@ -49,6 +49,11 @@ export function ReadingAssistantSupportPage() {
         <p className="support-related-link">
           <Link to="/okuma-asistani/gizlilik">Gizlilik Politikası</Link>
         </p>
+        <p className="support-related-link">
+          <Link to="/okuma-asistani/kullanim-kosullari">
+            Kullanım Koşulları
+          </Link>
+        </p>
       </section>
     </ReadingAssistantLayout>
   );

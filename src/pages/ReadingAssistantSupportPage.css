@@ -37,6 +37,13 @@
   font-size: 1.1rem;
 }
 
+.policy-updated {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
 .support-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
