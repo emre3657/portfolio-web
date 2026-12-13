@@ -16,9 +16,10 @@ export function ReadingAssistantTermsPage() {
         <section className="support-card">
           <h2>Uygulama hakkında</h2>
           <p>
-            Okuma Asistanı, Emre Ekinci tarafından geliştirilen, görsellerden
-            metin çıkarmanıza, metinlerinizi düzenlemenize, kaydetmenize ve
-            sesli dinlemenize yardımcı olan bir uygulamadır.
+            Okuma Asistanı, <strong>Emre Ekinci</strong> tarafından
+            geliştirilen, görsellerden metin çıkarmanıza, metinlerinizi
+            düzenlemenize, kaydetmenize ve sesli dinlemenize yardımcı olan bir
+            uygulamadır.
           </p>
           <p>
             Uygulamayı mevcut sürümünde ücretsiz olarak ve kullanıcı hesabı
